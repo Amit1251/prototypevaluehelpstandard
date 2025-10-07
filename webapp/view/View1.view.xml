@@ -1,0 +1,23 @@
+<mvc:View controllerName="prototypevaluehelpstandard.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <MultiInput
+                                        id="IdPlantOverVw"
+                                        name="{i18n>Plant}"
+                                        valueHelpRequest="onValueHelp"
+                                        showValueHelp="true"
+                                        width="30%"
+                                    />
+        <MultiInput
+                                        id="IdSecondOverVw"
+                                        name="{i18n>Second}"
+                                        valueHelpRequest="onValueHelp"
+                                        showValueHelp="true"
+                                        width="30%"
+                                    />
+
+        <Button id="idButton"  text="ShowMessageBox" press="onPressBtn"></Button>
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,36 @@
+<core:FragmentDefinition xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Dialog id="_IDGenDialog1"  title="{i18n>Plant}" contentWidth="10%">
+        <content>
+              <SearchField
+                        id="PlantSearchId"
+                        enabled="true"
+                        maxLength="0"
+                        placeholder="Search Here"
+                        showRefreshButton="false"
+                        showSearchButton="true"
+                        visible="true"
+                        width="305px"
+                        liveChange="PlantSearch"
+                        suggest="true"
+                        >
+                        </SearchField>
+
+            <Table id="PlantF4Table" items="{/ETS_PLANT_VHSet}">
+                <columns>
+                    <Column id="ColPlantID" >
+                        <Text id="TextPlantID" text="{i18n>Plant}"></Text>
+                    </Column>
+                </columns>
+                <items>
+                    <ColumnListItem id="PlantColumnListItem1"    selected="{selected}"   type="Active" press="PlantPressRow">
+                        <Text id="_IDGenText"  text="{Plant}"></Text>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+        <endButton>
+          <Button id="ButtonIdPlant" text="Close" type="Reject" press="PlantCloseDialog"></Button>
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>
